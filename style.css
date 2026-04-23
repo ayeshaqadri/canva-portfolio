@@ -1,0 +1,353 @@
+/* =======================
+   RESET + BASE
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #020617;
+    color: white;
+    line-height: 1.6;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 50px;
+    z-index: 1000;
+
+    background: rgba(2, 6, 23, 0.6);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    opacity: 0.8;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+    color: #24B1B7;
+}
+
+/* =======================
+   HERO
+======================= */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at top left, #24B1B7, transparent 40%),
+        radial-gradient(circle at bottom right, #0D6EFD, transparent 45%),
+        #020617;
+
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 72px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #fff, #24B1B7, #0D6EFD);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    margin-top: 15px;
+    opacity: 0.8;
+}
+
+/* BUTTONS */
+.hero-btns {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 26px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background: linear-gradient(135deg, #24B1B7, #0D6EFD);
+    color: white;
+}
+
+.btn.secondary {
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+/* glow */
+.glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.5;
+}
+
+.glow-1 {
+    width: 300px;
+    height: 300px;
+    background: #24B1B7;
+    top: 10%;
+    left: 10%;
+}
+
+.glow-2 {
+    width: 350px;
+    height: 350px;
+    background: #0D6EFD;
+    bottom: 10%;
+    right: 10%;
+}
+
+/* =======================
+   ABOUT
+======================= */
+.about {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    opacity: 0.75;
+}
+
+/* =======================
+   PORTFOLIO
+======================= */
+.portfolio {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.portfolio h2 {
+    font-size: 32px;
+}
+
+.grid {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.06);
+    padding: 15px;
+    border-radius: 18px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(36,177,183,0.4);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.card h3 {
+    margin-top: 10px;
+}
+
+.card p {
+    font-size: 13px;
+    opacity: 0.7;
+    margin: 10px 0;
+}
+
+.card a {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #24B1B7;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 13px;
+}
+
+.card a:hover {
+    background: #0D6EFD;
+}
+
+/* =======================
+   CONTACT (GLASS PANEL)
+======================= */
+.contact {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+}
+
+.contact p {
+    opacity: 0.7;
+    margin-bottom: 40px;
+}
+
+.contact-panel {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.contact-card {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+
+    padding: 20px;
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(15px);
+    transition: 0.3s;
+    text-decoration: none;
+    color: white;
+}
+
+.contact-card span {
+    font-size: 26px;
+}
+
+.contact-card h3 {
+    font-size: 15px;
+}
+
+.contact-card p {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    border-color: #24B1B7;
+}
+
+/* =======================
+   MOBILE RESPONSIVE
+======================= */
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .about,
+    .portfolio,
+    .contact {
+        padding: 70px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .nav-links {
+        display: none; /* simple mobile fix (optional hamburger later) */
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+}
